@@ -1,0 +1,100 @@
+canonical_key;is_term_0_or_1;entry_recommendation;suitable_for_dronedic_0_or_1
+aerial;0;no;0
+aerial vehicle;1;no;0
+aerial vehicles;1;no;0
+antenna placement;1;yes;1
+antenna system;1;yes;1
+anticipatory formation;0;no;0
+arm baseline;1;no;0
+available at https;0;no;0
+average tracking error;1;yes;1
+carrier thrust;1;yes;1
+carrier waveform;1;yes;1
+carrier waveforms;1;yes;1
+case study;0;no;0
+channel;1;yes;1
+city models;1;yes;1
+collaborative planning;1;yes;1
+communication;0;no;0
+communication and sensing;1;uncertain;0
+concurrent task;0;no;0
+constraints;0;no;0
+control;0;no;0
+doppler signatures;1;yes;1
+embodied uav agent;1;yes;1
+energy;0;no;0
+energy consumption;1;yes;1
+error;0;no;0
+flight altitude;1;yes;1
+framework;0;no;0
+ground station;1;yes;1
+heterogeneous environments;1;yes;1
+indoor outdoor;0;no;0
+integrated sensing;1;yes;1
+integrated sensing and communication;1;yes;1
+isac;1;yes;1
+joint trajectory optimization;1;yes;1
+load transfer;1;yes;1
+local;0;no;0
+median error;1;no;0
+micro-doppler signatures;1;yes;1
+model;0;no;0
+monitoring points;1;yes;1
+motion;0;no;0
+navigation;1;yes;1
+navigation success;0;no;0
+network;0;no;0
+network connectivity;1;yes;1
+number of sensor;0;no;0
+number of sensors;1;yes;1
+numerical results;0;no;0
+onboard inference;1;yes;1
+operational constraints;0;no;0
+paper;0;no;0
+paper presents;0;no;0
+paper proposes;0;no;0
+performance;0;no;0
+pinching antenna;1;yes;1
+policy optimization;1;no;0
+precise target localization;1;no;0
+prior work;0;no;0
+problem;0;no;0
+proposed;0;no;0
+random testing;1;no;0
+results;0;no;0
+results demonstrate;0;no;0
+rotor rate;1;yes;1
+satellite map;1;yes;1
+satellite maps;1;yes;1
+sensing;1;yes;1
+sensing and communication;1;yes;1
+simulation results;0;no;0
+tracking;1;no;0
+tracking control;1;yes;1
+tracking performance;1;yes;1
+trajectory generation;1;yes;1
+uav;1;no;0
+uav agent;1;yes;1
+uav agents;1;yes;1
+uav control;1;yes;1
+uav dispatching;1;yes;1
+uav image;1;yes;1
+uav images;1;uncertain;0
+uav localization;1;yes;1
+uav navigation;1;yes;1
+uav network;1;yes;1
+uav networks;1;yes;1
+uav surveillance;1;yes;1
+uavs;1;no;0
+unidirectional actuators;1;yes;1
+unmanned;1;no;0
+unmanned aerial;0;no;0
+unmanned aerial vehicle;1;no;0
+unmanned aerial vehicles;1;no;0
+unmanned surface vehicle;1;yes;1
+using;0;no;0
+vehicle;1;no;0
+vehicles;0;no;0
+vehicles with gimbaled;0;no;0
+visual localization;1;yes;1
+yaw feedforward;1;yes;1

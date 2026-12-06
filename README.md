@@ -2,9 +2,30 @@
 
 Research prototype for extracting and evaluating candidate terminology from scientific abstracts for the DroneDic terminology dictionary. The implementation uses baseline TF-IDF, multiword-oriented Balanced TF-IDF, spaCy Matcher, a rank-fusion Hybrid method, a conservative boundary-audit extension (**Hybrid v0.9**), and optional GigaChat-assisted draft generation.
 
-> **Status of this public-release preparation:** the original v0.9 Python modules, frozen rankings and preliminary labels were recovered from supplied research materials. This archive is a self-contained, tested **offline reproduction of the published preliminary metric table**, plus an executable extraction pipeline. The complete original abstract corpus and frozen DroneDic dictionary snapshot were **not** among the saved files; a fresh complete candidate-generation rerun requires recovering those inputs. The reconstructed `pipeline/corpus.py` and `pipeline/evaluation.py` are adapters rather than bit-for-bit copies of missing original modules. Do **not** claim full byte-for-byte regeneration of the five rankings until those inputs are restored and hashes validated.
+> **Status of this public-release preparation:** the original v0.9 Python modules, frozen rankings and preliminary labels were recovered from supplied research materials. The repository includes an offline metric calculation for both evaluation rounds and an executable extraction pipeline. The complete original abstract corpus and frozen DroneDic dictionary snapshot were **not** among the saved files; a fresh complete candidate-generation rerun requires recovering those inputs. The reconstructed `pipeline/corpus.py` and `pipeline/evaluation.py` are adapters rather than bit-for-bit copies of missing original modules. Do **not** claim full byte-for-byte regeneration of the five rankings until those inputs are restored and hashes validated.
 
-## Experiment overview
+## Reproduce the expert-based results (Table I)
+
+[The released expert annotations](data/annotations/v09_expert_labels_99.csv) cover the 99 distinct candidate keys in the 150 frozen Top-30 positions across five methods. The evaluation uses the same keys to join the annotations to each ranking. The [archived expert metrics](data/frozen/v09_expert_metrics.csv) contain all 15 combinations of method and cutoff (10, 20, and 30).
+
+| Column | Meaning |
+|---|---|
+| `canonical_key` | Candidate identifier used in the frozen rankings. |
+| `is_term_0_or_1` | Whether the expert judged the candidate a technical term in context. |
+| `entry_recommendation` | Expert recommendation for a possible new DroneDic entry. Values are `yes`, `no`, and `uncertain`. |
+| `suitable_for_dronedic_0_or_1` | Binary input for Useful@k. Only `yes` becomes 1. Both `no` and `uncertain` become 0, and all top-k positions stay in the denominator. |
+
+The expert identified 65 technical terms. Of these, 49 were recommended for a possible new entry, 14 received a negative recommendation, and two remained uncertain. The recommendations are provisional pending dictionary verification.
+
+Run with Python 3.10+ and the standard library:
+
+```bash
+python scripts/reproduce_metrics.py --labels data/annotations/v09_expert_labels_99.csv --output results/v09_expert_metrics.csv
+```
+
+The generated CSV matches the archived expert metrics. `--check-reported` checks the separate preliminary table.
+
+## Experiment overview and preliminary results
 
 The project uses **three disjoint sets of 50 arXiv publications** (150 unique arXiv IDs): an initial development corpus, holdout v0.8, and holdout v0.9. Only the v0.9 holdout is used for the five-way table presented below. The same 50 v0.9 abstracts were assessed by all five pipelines.
 
@@ -18,7 +39,7 @@ The project uses **three disjoint sets of 50 arXiv publications** (150 unique ar
 
 **Interpretation:** `Precision@k` is the fraction of top-k extracted candidates judged technical terms; `Useful@k` is the fraction judged suitable for a new DroneDic entry. Both are based on **preliminary, non-independent annotations** (`data/annotations/v09_preliminary_labels_99.csv`). Numbers are descriptive of this sample, not independently validated accuracy. Recall, confidence intervals, and generalization to all arXiv papers were **not measured**. GigaChat-generated cards are drafts requiring editorial review, not ground truth.
 
-## Quick start: reproduce the v0.9 table (offline)
+## Reproduce the preliminary v0.9 table (offline)
 
 The following only requires Python **3.10+ standard library** and works without internet, spaCy or a GigaChat account:
 
@@ -28,7 +49,7 @@ python scripts/reproduce_metrics.py --check-reported
 
 This produces `results/v09_metrics_recomputed.csv` and `.json` and asserts that all 15 method/k combinations match `data/frozen/v09_metrics_reported.csv`, including counts and both ratios. For each of five methods, it evaluates top **10, 20, and 30** ranked candidates using the 99 unique preliminary labels. A human-readable join of all 150 Top-30 positions, source sentences and arXiv identifiers is in [`data/annotations/v09_top30_with_context.csv`](data/annotations/v09_top30_with_context.csv); one row is explicitly missing source provenance in the frozen materials. A blank label is treated as **missing**, never as zero; the metric then remains blank.
 
-To recompute after **independent expert review**, fill the two annotation columns (`is_term_0_or_1`, `suitable_for_dronedic_0_or_1`) in a copy of `data/annotations/v09_blind_review_blank.csv` and run:
+To compute metrics for another review, fill the two annotation columns (`is_term_0_or_1`, `suitable_for_dronedic_0_or_1`) in a copy of `data/annotations/v09_blind_review_blank.csv` and run:
 
 ```bash
 python scripts/reproduce_metrics.py --labels path/to/expert_review.csv --output results/v09_expert_metrics.csv
@@ -108,4 +129,4 @@ Frozen methodology and program notes are described in [`docs/EXPERIMENT_NOTES.md
 
 ## Repository and reuse
 
-Suggested GitHub repository **slug**: `automated-uas-terminology-enrichment`. Use the full study title above as the display/title of the repository and paper. This repository is not yet published by this preparation. The archive intentionally does not assign a software license without the owner's decision. After publication, include the exact Git commit hash and permanent link in the article. To collaborate on writing/release with [Kate-PSU](https://github.com/Kate-PSU), add that GitHub account as a collaborator if write permission is appropriate; a public repository is already readable without an invitation.
+Suggested GitHub repository **slug**: `automated-uas-terminology-enrichment`. Use the full study title above as the display/title of the repository and paper. The archive intentionally does not assign a software license without the owner's decision. After publication, include the exact Git commit hash and permanent link in the article. To collaborate on writing/release with [Kate-PSU](https://github.com/Kate-PSU), add that GitHub account as a collaborator if write permission is appropriate; a public repository is already readable without an invitation.
