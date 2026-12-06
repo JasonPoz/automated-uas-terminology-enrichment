@@ -1,0 +1,30 @@
+{
+  "corpus_documents": 50,
+  "total_candidates": 1000,
+  "priority": 9,
+  "review": 142,
+  "low_priority": 746,
+  "reject": 103,
+  "shortlist": 150,
+  "ready_for_llm": 8,
+  "in_both_methods": 154,
+  "dictionary_existing_or_variant": 4,
+  "input_paths": [
+    "results\\holdout_v09\\hybrid\\candidates_all.json"
+  ],
+  "interpretation": "Heuristic priority score, NOT estimated precision. No expert or external validation.",
+  "boundary_policy": "v0.9_contextual_boundary_gate_not_expert_label",
+  "tier_changes": 56,
+  "transitions": {
+    "low_priority->low_priority": 743,
+    "low_priority->reject": 38,
+    "priority->priority": 9,
+    "priority->review": 10,
+    "reject->reject": 60,
+    "review->low_priority": 3,
+    "review->reject": 5,
+    "review->review": 132
+  },
+  "high_priority_to_review_or_reject": 10,
+  "limitations": "Tuned after v0.8 labels; re-evaluation on v0.8 is diagnostic, not independent evidence."
+}

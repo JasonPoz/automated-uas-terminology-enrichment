@@ -1,0 +1,118 @@
+{
+  "protocol_version": "DroneDic-holdout-benchmark-v0.8",
+  "created_at_utc": "2026-11-30T06:35:41.984732+00:00",
+  "corpus_fingerprint_sha256": "e3424a532c1d3eb7478e237bb6a96d06bff09edb4e31d6d84e1041cbd7b381d4",
+  "development_paper_count": 50,
+  "holdout_paper_count": 50,
+  "overlap_development_ids": 0,
+  "dictionary_snapshot_sha256": "66a74450a01ea87a3a3d69772f5a9cd23470790e2cc0ef29bd66dc21dd75d82e",
+  "code_sha256": {
+    "main.py": "0884f69019ff853ed245d2237f2a398f4d03baf6d5bb78b1a16385678c545a4c",
+    "pipeline/extract.py": "b7fe7d7441fab763f7ab741a46c7c93bc2fc4bd8555d46e966f49d95fbbe76fc",
+    "pipeline/pattern_matcher.py": "7b4eb6b1617e5299ef88a5359d8133b2a145abf2f9ba63bd264b86ef191bf3d5",
+    "pipeline/hybrid.py": "8d58111452d81e7d618f0afb54d83ecab1a0e86118133a8bfcb094eaab7609af",
+    "pipeline/quality_gate.py": "d385fd404e41c1a63d2b36f05009e25972da9083b0d4e71f884784ae45d987d3",
+    "pipeline/dictionary_match.py": "73e72be89fe0e9d352e4aacb66fca9419c6ab881eef9b9e677ee49e1ab66eb6a"
+  },
+  "method_configuration": {
+    "top_k": 1000,
+    "min_df": 1,
+    "ngram_max_tfidf": 4,
+    "pos_mode": "required",
+    "model_names": {
+      "baseline": "en_core_web_sm",
+      "balanced": "en_core_web_sm",
+      "matcher": "en_core_web_sm"
+    },
+    "matcher_max_words": 5,
+    "hybrid_quality_policy": "v0.5 (frozen, no tuning)"
+  },
+  "method_reports": {
+    "baseline": {
+      "documents": 50,
+      "ranking_mode": "baseline",
+      "extracted_candidates": 1000,
+      "single_word_candidates": 855,
+      "multiword_candidates": 145,
+      "proposed_for_review": 606,
+      "already_in_dictionary": 9,
+      "known_variants": 2,
+      "possible_duplicates": 1,
+      "spacy_model": "en_core_web_sm",
+      "note": "Candidates are unvalidated suggestions, NOT verified new terminology."
+    },
+    "balanced": {
+      "documents": 50,
+      "ranking_mode": "balanced",
+      "extracted_candidates": 1000,
+      "single_word_candidates": 0,
+      "multiword_candidates": 1000,
+      "proposed_for_review": 494,
+      "already_in_dictionary": 2,
+      "known_variants": 1,
+      "possible_duplicates": 0,
+      "spacy_model": "en_core_web_sm",
+      "note": "Candidates are unvalidated suggestions, NOT verified new terminology."
+    },
+    "matcher": {
+      "documents": 50,
+      "ranking_mode": "matcher",
+      "extracted_candidates": 1000,
+      "single_word_candidates": 0,
+      "multiword_candidates": 1000,
+      "proposed_for_review": 999,
+      "already_in_dictionary": 1,
+      "known_variants": 0,
+      "possible_duplicates": 2,
+      "spacy_model": "en_core_web_sm",
+      "note": "Candidates are unvalidated suggestions, NOT verified new terminology."
+    },
+    "hybrid": {
+      "corpus_documents": 50,
+      "total_candidates": 1000,
+      "priority": 16,
+      "review": 148,
+      "low_priority": 776,
+      "reject": 60,
+      "shortlist": 163,
+      "ready_for_llm": 15,
+      "in_both_methods": 158,
+      "dictionary_existing_or_variant": 1,
+      "input_paths": [],
+      "interpretation": "Heuristic priority score, NOT estimated precision. No expert or external validation."
+    }
+  },
+  "overlap": {
+    "balanced_and_matcher_unique_candidates": 165,
+    "hybrid_priority_terms": [
+      "unmanned aerial vehicle",
+      "obstacle avoidance",
+      "uav navigation",
+      "uav trajectory",
+      "trajectory planning",
+      "uav detection",
+      "uav alerts",
+      "multirotor drone",
+      "uav mobility",
+      "simulations with real gps",
+      "lidar sensor",
+      "windows in straight flight",
+      "problem of autonomous navigation",
+      "uav videos",
+      "localization supervision",
+      "flexible autonomous flight"
+    ]
+  },
+  "evaluation": {
+    "blind_review_unique_terms": 96,
+    "evaluation_k": 30,
+    "annotation_sample_design": "complete union of each method top-k, shuffled",
+    "annotation_seed": 2027,
+    "precision_at_10": null,
+    "precision_at_20": null,
+    "precision_at_30": null,
+    "reason": "No independent labels provided; review file is intentionally blank",
+    "recall": null,
+    "note": "Candidate-based manual labels cannot estimate recall across all terms in texts"
+  }
+}

@@ -1,0 +1,151 @@
+﻿method;rank;canonical_key;term;dictionary_status;is_term;suitable_new_card;annotation_note;annotation_confidence
+baseline;1;uav;uav;exists;1;0;Сокращение UAV существует в выгрузке словаря.;clear
+baseline;2;sensing;sensing;new_candidate;0;0;Изолированное общее слово, без метода измерений.;clear
+baseline;3;aerial;aerial;new_candidate;0;0;Прилагательное без существительного.;clear
+baseline;4;framework;framework;new_candidate;0;0;Родовое слово из описания предлагаемого метода.;clear
+baseline;5;communication;communication;new_candidate;0;0;Общее слово без конкретизации связи.;clear
+baseline;6;model;model;new_candidate;0;0;Общее слово из научного текста.;clear
+baseline;7;vehicles;vehicles;new_candidate;0;0;Родовое название транспортных средств.;clear
+baseline;8;control;control;new_candidate;0;0;Общий термин без предметного уточнения.;clear
+baseline;9;unmanned;unmanned;new_candidate;0;0;Прилагательное без существительного.;clear
+baseline;10;uavs;uavs;known_variant;1;0;Вариант существующего термина UAV.;clear
+baseline;11;performance;performance;new_candidate;0;0;Общая характеристика результатов.;clear
+baseline;12;tracking;tracking;exists;1;0;Существующий словарный термин tracking.;clear
+baseline;13;vehicle;vehicle;new_candidate;0;0;Общее название транспортного средства.;clear
+baseline;14;navigation;navigation;new_candidate;1;0;Корректная техническая область, но общее слово «навигация» без БАС-специфики.;borderline
+baseline;15;unmanned aerial;unmanned aerial;new_candidate;0;0;Неполный фрагмент «unmanned aerial vehicle».;clear
+baseline;16;error;error;new_candidate;0;0;Общее слово «ошибка» без технического уточнения.;clear
+baseline;17;problem;problem;new_candidate;0;0;Общее слово из текста публикации.;clear
+baseline;18;network;network;new_candidate;0;0;Слишком общий термин «сеть» без вида сети.;clear
+baseline;19;energy;energy;new_candidate;0;0;Общее физическое понятие без конкретизации.;clear
+baseline;20;isac;isac;new_candidate;1;0;"Акроним ISAC; разумнее связать как вариант с развёрнутым названием.";borderline
+baseline;21;constraints;constraints;new_candidate;0;0;Общее слово без характеристики ограничений.;clear
+baseline;22;local;local;new_candidate;0;0;Прилагательное вне полного названия локального метода.;clear
+baseline;23;channel;channel;new_candidate;0;0;"Изолированное родовое слово; нужен уточняющий термин channel.";clear
+baseline;24;proposed;proposed;new_candidate;0;0;Метатекст.;clear
+baseline;25;using;using;new_candidate;0;0;Причастие/предлог в исходной фразе.;clear
+baseline;26;paper;paper;new_candidate;0;0;Обычное слово из метатекста публикации.;clear
+baseline;27;results;results;new_candidate;0;0;Метатекст публикации.;clear
+baseline;28;motion;motion;new_candidate;0;0;Слишком широкое бытовое слово без определяющего признака.;clear
+baseline;29;unmanned aerial vehicle;unmanned aerial vehicle;exists;1;0;Термин существует в выгрузке DroneDic.;clear
+baseline;30;aerial vehicle;aerial vehicle;new_candidate;0;0;Неполный фрагмент «unmanned aerial vehicle».;clear
+balanced;1;unmanned aerial;unmanned aerial;new_candidate;0;0;Неполный фрагмент «unmanned aerial vehicle».;clear
+balanced;2;aerial vehicle;aerial vehicle;new_candidate;0;0;Неполный фрагмент «unmanned aerial vehicle».;clear
+balanced;3;unmanned aerial vehicle;unmanned aerial vehicle;exists;1;0;Термин существует в выгрузке DroneDic.;clear
+balanced;4;aerial vehicles;aerial vehicles;new_candidate;0;0;Общий фрагмент полного названия «unmanned aerial vehicle».;clear
+balanced;5;unmanned aerial vehicles;unmanned aerial vehicles;known_variant;1;0;Форма множественного числа уже существующего «unmanned aerial vehicle».;clear
+balanced;6;pinching antenna;pinching antenna;new_candidate;1;0;Конкретный тип антенн, технический термин в смежной радиосвязи.;borderline
+balanced;7;integrated sensing;integrated sensing;new_candidate;0;0;Частичный фрагмент выражения ISAC.;clear
+balanced;8;sensing and communication;sensing and communication;new_candidate;0;0;Обрывок полного «integrated sensing and communication».;clear
+balanced;9;integrated sensing and communication;integrated sensing and communication;new_candidate;1;1;Полное название технологии ISAC, используемой в системах БПЛА.;clear
+balanced;10;results demonstrate;results demonstrate;new_candidate;0;0;Метатекст научной статьи.;clear
+balanced;11;paper proposes;paper proposes;new_candidate;0;0;Фраза из описания статьи.;clear
+balanced;12;simulation results;simulation results;new_candidate;0;0;Типичный фрагмент метатекста научной статьи.;clear
+balanced;13;paper presents;paper presents;new_candidate;0;0;Метатекст научной публикации.;clear
+balanced;14;operational constraints;operational constraints;new_candidate;0;0;Слишком общий тип ограничений, без самостоятельного термина.;clear
+balanced;15;carrier waveforms;carrier waveforms;new_candidate;1;0;То же понятие carrier waveforms с иной нормализацией.;clear
+balanced;16;case study;case study;new_candidate;0;0;Общенаучное выражение «пример исследования».;clear
+balanced;17;network connectivity;network connectivity;new_candidate;1;0;Корректное понятие сетевой связанности, не только БАС.;clear
+balanced;18;numerical results;numerical results;new_candidate;0;0;Фраза отчёта о численных результатах.;clear
+balanced;19;uav agents;uav agents;new_candidate;1;0;"Общие автономные агенты-БПЛА; недостаточно определён отдельный словарный смысл.";borderline
+balanced;20;concurrent task;concurrent task;new_candidate;0;0;Неполное/описательное «concurrent task demands».;clear
+balanced;21;collaborative planning;collaborative planning;new_candidate;1;1;Совместное планирование для групп робототехнических агентов, применимо к БАС.;borderline
+balanced;22;policy optimization;policy optimization;new_candidate;1;0;Общий термин обучения с подкреплением, не привязан к БАС.;borderline
+balanced;23;communication and sensing;communication and sensing;new_candidate;0;0;Контекстная координация, не цельное название технологии ISAC.;clear
+balanced;24;heterogeneous environments;heterogeneous environments;new_candidate;0;0;Общая характеристика условий эксперимента.;clear
+balanced;25;micro-doppler signatures;micro-doppler signatures;new_candidate;1;1;Микродоплеровская сигнатура в радиолокационном распознавании БПЛА.;clear
+balanced;26;indoor outdoor;indoor outdoor;new_candidate;0;0;Перечисление классов сценариев Indoor/Outdoor.;clear
+balanced;27;vehicles with gimbaled;vehicles with gimbaled;new_candidate;0;0;Обрезано на предлоге/причастии, неполное название.;clear
+balanced;28;uav control;uav control;new_candidate;1;1;Управление БПЛА — базовая функциональная категория.;clear
+balanced;29;available at https;available at https;new_candidate;0;0;Артефакт извлечения адреса из публикации.;clear
+balanced;30;energy consumption;energy consumption;new_candidate;1;0;Общеинженерная величина энергопотребления.;clear
+matcher;1;unmanned aerial vehicle;unmanned aerial vehicle;exists;1;0;Термин существует в выгрузке DroneDic.;clear
+matcher;2;simulation results;simulation results;new_candidate;0;0;Типичный фрагмент метатекста научной статьи.;clear
+matcher;3;uav networks;uav networks;new_candidate;1;1;Название сетей БПЛА — самостоятельный термин БАС.;clear
+matcher;4;uav agents;uav agents;new_candidate;1;0;"Общие автономные агенты-БПЛА; недостаточно определён отдельный словарный смысл.";borderline
+matcher;5;uav control;uav control;new_candidate;1;1;Управление БПЛА — базовая функциональная категория.;clear
+matcher;6;doppler signatures;doppler signatures;new_candidate;1;0;Радиолокационные доплеровские сигнатуры, но в тексте важнее «micro-Doppler».;borderline
+matcher;7;integrated sensing;integrated sensing;new_candidate;0;0;Частичный фрагмент выражения ISAC.;clear
+matcher;8;satellite maps;satellite maps;new_candidate;1;0;Повтор спутниковых карт с другим ключом нормализации.;clear
+matcher;9;ground station;ground station;new_candidate;1;1;Наземная станция управления/связи — понятие инфраструктуры БАС.;clear
+matcher;10;carrier waveforms;carrier waveforms;new_candidate;1;0;То же понятие carrier waveforms с иной нормализацией.;clear
+matcher;11;collaborative planning;collaborative planning;new_candidate;1;1;Совместное планирование для групп робототехнических агентов, применимо к БАС.;borderline
+matcher;12;uav navigation;uav navigation;new_candidate;1;1;Устойчивая задача навигации БПЛА.;clear
+matcher;13;antenna placement;antenna placement;new_candidate;1;0;"Задача размещения антенн из теории связи; не отдельный термин БАС.";clear
+matcher;14;antenna system;antenna system;new_candidate;0;0;"Слишком родовое название антенн; полное «pinching antenna system».";clear
+matcher;15;network connectivity;network connectivity;new_candidate;1;0;Корректное понятие сетевой связанности, не только БАС.;clear
+matcher;16;unidirectional actuators;unidirectional actuators;new_candidate;1;0;Технические исполнительные механизмы, шире терминологии БАС.;borderline
+matcher;17;uav images;uav images;new_candidate;0;0;То же описательное «UAV images», другой ключ нормализации.;clear
+matcher;18;random testing;random testing;new_candidate;1;0;Общий термин тестирования ПО, не специфичен для БАС.;borderline
+matcher;19;city models;city models;new_candidate;1;0;Цифровые модели города используются для навигации, но это более широкая ГИС-терминология.;borderline
+matcher;20;flight altitude;flight altitude;new_candidate;1;1;Высота полёта — ключевой параметр эксплуатации БПЛА.;borderline
+matcher;21;monitoring points;monitoring points;new_candidate;0;0;Описательное сочетание «пункты наблюдения», не устойчивое название технологии.;clear
+matcher;22;anticipatory formation;anticipatory formation;new_candidate;0;0;Часть более сложной конструкции «anticipatory formation-yaw feedforward».;borderline
+matcher;23;arm baseline;arm baseline;new_candidate;0;0;«Базовый метод для манипулятора» — контекстное описание сравнения.;clear
+matcher;24;yaw feedforward;yaw feedforward;new_candidate;1;0;"Подход прямой связи по курсу; фрагмент специализированной схемы управления.";borderline
+matcher;25;median error;median error;new_candidate;1;0;"Статистическая характеристика ошибки; не специфична для БАС.";borderline
+matcher;26;number of sensors;number of sensors;new_candidate;0;0;"То же общее описание количества датчиков; вариант ключа №43.";clear
+matcher;27;energy consumption;energy consumption;new_candidate;1;0;Общеинженерная величина энергопотребления.;clear
+matcher;28;prior work;prior work;new_candidate;0;0;Общенаучная связка «предыдущие работы».;clear
+matcher;29;carrier thrust;carrier thrust;new_candidate;1;0;Тяга несущего аппарата — параметр в эксперименте, не отдельное устойчивое слово БАС.;borderline
+matcher;30;load transfer;load transfer;new_candidate;1;0;Перенос нагрузки в динамике и посадке — общеинженерный процесс.;borderline
+hybrid;1;unmanned aerial vehicle;unmanned aerial vehicle;exists;1;0;Термин существует в выгрузке DroneDic.;clear
+hybrid;2;uav agent;uav agents;new_candidate;1;0;Повтор понятия UAV agents с альтернативной канонизацией.;borderline
+hybrid;3;uav control;uav control;new_candidate;1;1;Управление БПЛА — базовая функциональная категория.;clear
+hybrid;4;uav navigation;uav navigation;new_candidate;1;1;Устойчивая задача навигации БПЛА.;clear
+hybrid;5;uav image;uav images;new_candidate;0;0;Описательные «изображения с БПЛА», предпочтительнее UAV imagery как термин.;borderline
+hybrid;6;flight altitude;flight altitude;new_candidate;1;1;Высота полёта — ключевой параметр эксплуатации БПЛА.;borderline
+hybrid;7;unmanned surface vehicle;unmanned surface vehicle;new_candidate;1;0;"Беспилотное надводное судно; смежная, но не авиационная категория.";borderline
+hybrid;8;visual localization;visual localization;new_candidate;1;1;Отдельная задача визуальной локализации БПЛА.;clear
+hybrid;9;uav localization;uav localization;new_candidate;1;1;Самостоятельная задача локализации БПЛА.;clear
+hybrid;10;integrated sensing and communication;integrated sensing and communication;new_candidate;1;1;Полное название технологии ISAC, используемой в системах БПЛА.;clear
+hybrid;11;uav dispatching;uav dispatching;new_candidate;1;1;Диспетчеризация/назначение БПЛА на задание, операционная функция.;borderline
+hybrid;12;rotor rate;rotor rate;new_candidate;1;1;Частота/скорость вращения ротора — параметр БПЛА.;clear
+hybrid;13;onboard inference;onboard inference;new_candidate;1;1;"Выполнение инференса на борту; актуально для БАС.";borderline
+hybrid;14;precise target localization;precise target localization;new_candidate;0;0;Необязательное прилагательное «precise» к термину target localization.;clear
+hybrid;15;joint trajectory optimization;joint trajectory optimization;new_candidate;1;0;Техническая задача оптимизации, но «joint» здесь контекстное уточнение.;borderline
+hybrid;16;average tracking error;average tracking error;new_candidate;1;0;"Измеримый показатель качества слежения; общеинженерный.";borderline
+hybrid;17;navigation success;navigation success;new_candidate;0;0;Контекстный показатель «успешность навигации», не название метрики с формализацией.;clear
+hybrid;18;trajectory generation;trajectory generation;new_candidate;1;1;Генерация траекторий — задача планирования и управления полётом.;clear
+hybrid;19;tracking performance;tracking performance;new_candidate;0;0;Общее описание качества слежения, не самостоятельный термин.;clear
+hybrid;20;integrated sensing;integrated sensing;new_candidate;0;0;Частичный фрагмент выражения ISAC.;clear
+hybrid;21;uav network;uav networks;new_candidate;1;1;Повтор UAV networks с ключом в единственном числе.;clear
+hybrid;22;ground station;ground station;new_candidate;1;1;Наземная станция управления/связи — понятие инфраструктуры БАС.;clear
+hybrid;23;satellite map;satellite maps;new_candidate;1;0;Тип карт/данных для локализации, но не особая технология БАС.;clear
+hybrid;24;communication and sensing;communication and sensing;new_candidate;0;0;Контекстная координация, не цельное название технологии ISAC.;clear
+hybrid;25;number of sensor;number of sensors;new_candidate;0;0;Количественная фраза, не самостоятельный термин.;clear
+hybrid;26;tracking control;tracking control;new_candidate;1;0;Корректный термин теории управления, но в статье требует уточнения вида управления.;borderline
+hybrid;27;carrier waveform;carrier waveforms;new_candidate;1;0;Устоявшееся понятие радиосигналов, шире области БАС.;borderline
+hybrid;28;uav surveillance;uav surveillance;new_candidate;1;1;"Применение БПЛА для наблюдения; устойчивая прикладная категория.";borderline
+hybrid;29;collaborative planning;collaborative planning;new_candidate;1;1;Совместное планирование для групп робототехнических агентов, применимо к БАС.;borderline
+hybrid;30;network connectivity;network connectivity;new_candidate;1;0;Корректное понятие сетевой связанности, не только БАС.;clear
+hybrid_v09;1;unmanned aerial vehicle;unmanned aerial vehicle;exists;1;0;Термин существует в выгрузке DroneDic.;clear
+hybrid_v09;2;uav control;uav control;new_candidate;1;1;Управление БПЛА — базовая функциональная категория.;clear
+hybrid_v09;3;uav navigation;uav navigation;new_candidate;1;1;Устойчивая задача навигации БПЛА.;clear
+hybrid_v09;4;flight altitude;flight altitude;new_candidate;1;1;Высота полёта — ключевой параметр эксплуатации БПЛА.;borderline
+hybrid_v09;5;unmanned surface vehicle;unmanned surface vehicle;new_candidate;1;0;"Беспилотное надводное судно; смежная, но не авиационная категория.";borderline
+hybrid_v09;6;visual localization;visual localization;new_candidate;1;1;Отдельная задача визуальной локализации БПЛА.;clear
+hybrid_v09;7;uav localization;uav localization;new_candidate;1;1;Самостоятельная задача локализации БПЛА.;clear
+hybrid_v09;8;integrated sensing and communication;integrated sensing and communication;new_candidate;1;1;Полное название технологии ISAC, используемой в системах БПЛА.;clear
+hybrid_v09;9;precise target localization;precise target localization;new_candidate;0;0;Необязательное прилагательное «precise» к термину target localization.;clear
+hybrid_v09;10;integrated sensing;integrated sensing;new_candidate;0;0;Частичный фрагмент выражения ISAC.;clear
+hybrid_v09;11;uav agent;uav agents;new_candidate;1;0;Повтор понятия UAV agents с альтернативной канонизацией.;borderline
+hybrid_v09;12;uav network;uav networks;new_candidate;1;1;Повтор UAV networks с ключом в единственном числе.;clear
+hybrid_v09;13;ground station;ground station;new_candidate;1;1;Наземная станция управления/связи — понятие инфраструктуры БАС.;clear
+hybrid_v09;14;uav image;uav images;new_candidate;0;0;Описательные «изображения с БПЛА», предпочтительнее UAV imagery как термин.;borderline
+hybrid_v09;15;communication and sensing;communication and sensing;new_candidate;0;0;Контекстная координация, не цельное название технологии ISAC.;clear
+hybrid_v09;16;uav dispatching;uav dispatching;new_candidate;1;1;Диспетчеризация/назначение БПЛА на задание, операционная функция.;borderline
+hybrid_v09;17;tracking control;tracking control;new_candidate;1;0;Корректный термин теории управления, но в статье требует уточнения вида управления.;borderline
+hybrid_v09;18;rotor rate;rotor rate;new_candidate;1;1;Частота/скорость вращения ротора — параметр БПЛА.;clear
+hybrid_v09;19;onboard inference;onboard inference;new_candidate;1;1;"Выполнение инференса на борту; актуально для БАС.";borderline
+hybrid_v09;20;carrier waveform;carrier waveforms;new_candidate;1;0;Устоявшееся понятие радиосигналов, шире области БАС.;borderline
+hybrid_v09;21;uav surveillance;uav surveillance;new_candidate;1;1;"Применение БПЛА для наблюдения; устойчивая прикладная категория.";borderline
+hybrid_v09;22;joint trajectory optimization;joint trajectory optimization;new_candidate;1;0;Техническая задача оптимизации, но «joint» здесь контекстное уточнение.;borderline
+hybrid_v09;23;satellite map;satellite maps;new_candidate;1;0;Тип карт/данных для локализации, но не особая технология БАС.;clear
+hybrid_v09;24;collaborative planning;collaborative planning;new_candidate;1;1;Совместное планирование для групп робототехнических агентов, применимо к БАС.;borderline
+hybrid_v09;25;network connectivity;network connectivity;new_candidate;1;0;Корректное понятие сетевой связанности, не только БАС.;clear
+hybrid_v09;26;average tracking error;average tracking error;new_candidate;1;0;"Измеримый показатель качества слежения; общеинженерный.";borderline
+hybrid_v09;27;navigation success;navigation success;new_candidate;0;0;Контекстный показатель «успешность навигации», не название метрики с формализацией.;clear
+hybrid_v09;28;trajectory generation;trajectory generation;new_candidate;1;1;Генерация траекторий — задача планирования и управления полётом.;clear
+hybrid_v09;29;energy consumption;energy consumption;new_candidate;1;0;Общеинженерная величина энергопотребления.;clear
+hybrid_v09;30;embodied uav agent;embodied uav agents;new_candidate;1;0;Обозначение автономных агентов-БПЛА, но «embodied» здесь уточняющий модификатор.;borderline

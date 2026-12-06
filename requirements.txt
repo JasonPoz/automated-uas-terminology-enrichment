@@ -1,0 +1,5 @@
+# Freeze exact versions for a published replication when available.
+scikit-learn>=1.4,<2.0
+spacy>=3.7,<4.0
+truststore>=0.10,<1.0; platform_system=="Windows"
+pytest>=8,<10

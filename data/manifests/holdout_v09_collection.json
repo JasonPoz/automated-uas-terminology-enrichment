@@ -1,0 +1,529 @@
+{
+  "protocol_version": "DroneDic-holdout-v0.8",
+  "collected_at_utc": "2026-11-30T06:57:47.665622+00:00",
+  "corpus_dir": "data\\corpus_holdout_v09",
+  "search_query": "(all:\"unmanned aerial vehicle\" OR all:\"unmanned aircraft system\" OR all:\"UAV navigation\" OR all:\"drone flight control\")",
+  "sort": "submittedDate descending",
+  "selection": "first unique matching results excluding all development paper IDs",
+  "development_candidates_source": "results\\hybrid_v05\\en\\candidates_all.json",
+  "development_paper_count": 50,
+  "development_ids": [
+    "2610.39226",
+    "2610.39379",
+    "2610.40801",
+    "2610.41053",
+    "2611.00763",
+    "2611.01812",
+    "2611.02157",
+    "2611.03047",
+    "2611.03120",
+    "2611.03314",
+    "2611.03728",
+    "2611.03884",
+    "2611.04252",
+    "2611.04474",
+    "2611.04980",
+    "2611.05131",
+    "2611.05503",
+    "2611.06635",
+    "2611.06770",
+    "2611.07279",
+    "2611.07687",
+    "2611.07705",
+    "2611.07862",
+    "2611.07977",
+    "2611.08928",
+    "2611.09019",
+    "2611.09435",
+    "2611.10355",
+    "2611.10498",
+    "2611.12317",
+    "2611.12639",
+    "2611.12671",
+    "2611.12684",
+    "2611.12952",
+    "2611.13510",
+    "2611.13574",
+    "2611.13890",
+    "2611.13892",
+    "2611.14102",
+    "2611.15059",
+    "2611.15277",
+    "2611.15612",
+    "2611.15787",
+    "2611.15809",
+    "2611.16646",
+    "2611.16822",
+    "2611.17163",
+    "2611.17330",
+    "2611.17659",
+    "2611.17803"
+  ],
+  "development_ids_sha256": "375e4bca382dcedcb196465b87724510c9766eaedacc543fc63ed31d4e139f6a",
+  "additional_excluded_ids": [
+    "2611.18813",
+    "2611.18924",
+    "2611.19366",
+    "2611.19495",
+    "2611.19703",
+    "2611.19818",
+    "2611.19865",
+    "2611.20372",
+    "2611.20593",
+    "2611.20859",
+    "2611.21311",
+    "2611.22883",
+    "2611.23491",
+    "2611.23927",
+    "2611.23930",
+    "2611.24077",
+    "2611.24244",
+    "2611.24466",
+    "2611.25249",
+    "2611.25556",
+    "2611.25558",
+    "2611.25568",
+    "2611.26023",
+    "2611.26048",
+    "2611.26828",
+    "2611.27272",
+    "2611.27346",
+    "2611.27659",
+    "2611.28486",
+    "2611.28800",
+    "2611.28850",
+    "2611.28887",
+    "2611.29507",
+    "2611.30107",
+    "2611.30114",
+    "2611.30339",
+    "2611.30463",
+    "2611.31671",
+    "2611.32475",
+    "2611.32493",
+    "2611.32799",
+    "2611.33514",
+    "2611.33855",
+    "2611.33905",
+    "2611.34540",
+    "2611.34818",
+    "2611.36018",
+    "2611.36330",
+    "2611.37462",
+    "2611.37770"
+  ],
+  "additional_excluded_count": 50,
+  "additional_exclusion_manifests": [
+    "results\\holdout_v08_collection.json"
+  ],
+  "holdout_documents": 50,
+  "overlap_development_ids": 0,
+  "excluded_overlapping_results": 100,
+  "duplicate_or_same_abstract_results": 0,
+  "pages_requested": 2,
+  "last_arxiv_offset": 120,
+  "documents": [
+    {
+      "id": "2610.10872",
+      "source_id": "2610.10872v1",
+      "source_url": "http://arxiv.org/abs/2610.10872v1",
+      "title": "Low-complexity Equalization of Zak-OTFS Via Neumann Series",
+      "published": "2026-10-07T20:17:27Z",
+      "abstract_sha256": "b85945b6346ad16d04265b0ab32f5a1f1fafe55affe97748caf3158fa66e2592"
+    },
+    {
+      "id": "2610.10994",
+      "source_id": "2610.10994v1",
+      "source_url": "http://arxiv.org/abs/2610.10994v1",
+      "title": "From Echoes to Evidence: Cooperative Fusion for Integrated Sensing and Communication",
+      "published": "2026-10-07T23:28:03Z",
+      "abstract_sha256": "d4a571ccc6280ec6d83f6839d4aa0434fa148b1def882c1b5068d30f57416cbd"
+    },
+    {
+      "id": "2610.11130",
+      "source_id": "2610.11130v1",
+      "source_url": "http://arxiv.org/abs/2610.11130v1",
+      "title": "A User-Triggered UAV Dispatching System for Precise and Timely Mountain Search Missions",
+      "published": "2026-10-08T02:56:49Z",
+      "abstract_sha256": "f03736695b188b0ad42081c2ec25d5df3e161866ae8a0ab73d7ab21f45ca51d8"
+    },
+    {
+      "id": "2610.11434",
+      "source_id": "2610.11434v1",
+      "source_url": "http://arxiv.org/abs/2610.11434v1",
+      "title": "An Embodied Multiagent Framework Based on Token Communications for Cooperative ISAC",
+      "published": "2026-10-08T07:56:55Z",
+      "abstract_sha256": "b4df9a52ab006e03f1cabf15d6f5066781375dfd13beaa7da2c6394305ad2843"
+    },
+    {
+      "id": "2610.12670",
+      "source_id": "2610.12670v1",
+      "source_url": "http://arxiv.org/abs/2610.12670v1",
+      "title": "Robust and Scalable UAV-UGV Planning for Aerial Monitoring under Energy and Precedence Constraints",
+      "published": "2026-10-08T19:47:55Z",
+      "abstract_sha256": "4961faa8b638e0f3efe9222bac6866d4a99bc9d7499bfab9913fe90392379a02"
+    },
+    {
+      "id": "2610.13190",
+      "source_id": "2610.13190v1",
+      "source_url": "http://arxiv.org/abs/2610.13190v1",
+      "title": "Prediction-Informed Landing Window Planning for UAV Landing on USV in High Sea States",
+      "published": "2026-10-09T08:12:13Z",
+      "abstract_sha256": "2979e84ea6ed37fd109005e1fccbb9b19e62ded20c2ad8b6e4947354390d8987"
+    },
+    {
+      "id": "2610.13220",
+      "source_id": "2610.13220v1",
+      "source_url": "http://arxiv.org/abs/2610.13220v1",
+      "title": "Multi-Modal Graph Neural Network-Inspired Vessel Identification and Tracking for UAV-Based Maritime Surveillance",
+      "published": "2026-10-09T08:37:39Z",
+      "abstract_sha256": "58728333361c60564d57ad9fcfa51e91a5483a0105bd0236437bbdd46e3bb1c6"
+    },
+    {
+      "id": "2610.13576",
+      "source_id": "2610.13576v1",
+      "source_url": "http://arxiv.org/abs/2610.13576v1",
+      "title": "Direct Vector Field Guidance for Path Following",
+      "published": "2026-10-09T13:28:25Z",
+      "abstract_sha256": "cb83cb9068b7f570356e8059f0298da83bb53171c25349a78d100f9fd935a723"
+    },
+    {
+      "id": "2610.14516",
+      "source_id": "2610.14516v1",
+      "source_url": "http://arxiv.org/abs/2610.14516v1",
+      "title": "UAV SAR Imaging via Diffusion Posterior Sampling under Non-Ideal Motion in ISAC Systems",
+      "published": "2026-10-10T03:24:06Z",
+      "abstract_sha256": "56616947abecac2dc84fee2dd0efa708005223a42f540152d7d70baffba58500"
+    },
+    {
+      "id": "2610.14545",
+      "source_id": "2610.14545v1",
+      "source_url": "http://arxiv.org/abs/2610.14545v1",
+      "title": "DeepTelecom: A Differentiable Multimodal Framework for Channel Twinning in Dynamic Heterogeneous Wireless Environments",
+      "published": "2026-10-10T04:00:56Z",
+      "abstract_sha256": "de8d0920898c9d081a6e87ab5286a660a8f3d40ceb779848102c30a8201bea26"
+    },
+    {
+      "id": "2610.14639",
+      "source_id": "2610.14639v1",
+      "source_url": "http://arxiv.org/abs/2610.14639v1",
+      "title": "Defending Consensus-Based Cooperative Sensing Against Conformity-Driven Byzantine Attacks in 6G UAV Swarm Networks",
+      "published": "2026-10-10T06:43:39Z",
+      "abstract_sha256": "e77dc3ee5ba7657b64369432cf673697b61fa86cc6ac7cbdeadada267c03ad88"
+    },
+    {
+      "id": "2610.14702",
+      "source_id": "2610.14702v1",
+      "source_url": "http://arxiv.org/abs/2610.14702v1",
+      "title": "BGC-Nav: Cross-Altitude Multi-UAV Collaborative Navigation via Belief-Guided Coupling",
+      "published": "2026-10-10T08:19:56Z",
+      "abstract_sha256": "56db4538cf6c5116a6426a1f62902104716de4043668135a4b2bbd3e83c74c41"
+    },
+    {
+      "id": "2610.14866",
+      "source_id": "2610.14866v1",
+      "source_url": "http://arxiv.org/abs/2610.14866v1",
+      "title": "ScalLoc: Continuous Oblique Thermal UAV Geo-Localization with a 2D Satellite Map",
+      "published": "2026-10-10T12:35:57Z",
+      "abstract_sha256": "ffe7b5e6547f7804345ef49a7824ad16b9a667940167b9af77c887da18291d1d"
+    },
+    {
+      "id": "2610.14945",
+      "source_id": "2610.14945v1",
+      "source_url": "http://arxiv.org/abs/2610.14945v1",
+      "title": "DSM-Free UAV Visual Localization via Latent-Depth Variable Projection and Structure-Adaptive Coupling",
+      "published": "2026-10-10T14:20:43Z",
+      "abstract_sha256": "c12456da89057352e1872db77859a2be1e897a0b2f146aafde94396853fff482"
+    },
+    {
+      "id": "2610.15072",
+      "source_id": "2610.15072v1",
+      "source_url": "http://arxiv.org/abs/2610.15072v1",
+      "title": "UAV-Mounted Hybrid RIS-Assisted ISAC-RSMA: Performance Analysis with Imperfect CSI and SIC",
+      "published": "2026-10-10T17:10:03Z",
+      "abstract_sha256": "6e0aabae1ea827c21e9abc39a6bd860103b39bdb6d881f3fa1784daa5d14ef00"
+    },
+    {
+      "id": "2610.15122",
+      "source_id": "2610.15122v2",
+      "source_url": "http://arxiv.org/abs/2610.15122v2",
+      "title": "Targeting the Right Situations: Mutation Testing of Fuzzy-Powered Situation Hyperspace",
+      "published": "2026-10-10T18:55:12Z",
+      "abstract_sha256": "2460b503cd78106c03a3af9ac141e19109930c2888747e4e809a6bb39b616c52"
+    },
+    {
+      "id": "2610.15740",
+      "source_id": "2610.15740v1",
+      "source_url": "http://arxiv.org/abs/2610.15740v1",
+      "title": "Multimodal Sensor-Gated Mid-Air Launch and Vision-Based Recovery of a Child UAV on a Hovering Mothership Drone",
+      "published": "2026-10-11T16:23:16Z",
+      "abstract_sha256": "40f5ff8855ff7fe756ddd2a3bc1b504c25cd39726ca20a52efc692ccd16c344e"
+    },
+    {
+      "id": "2610.16342",
+      "source_id": "2610.16342v1",
+      "source_url": "http://arxiv.org/abs/2610.16342v1",
+      "title": "Analysis of Integrated Communication and Sensing in Cylindrical Aerial Corridors",
+      "published": "2026-10-12T08:01:20Z",
+      "abstract_sha256": "25fae3d12b5517bb964d192893bccc03731af24d6bbab5fa6d5f1c6d607e0053"
+    },
+    {
+      "id": "2610.17642",
+      "source_id": "2610.17642v1",
+      "source_url": "http://arxiv.org/abs/2610.17642v1",
+      "title": "Low-Altitude Agentic Networks: From UAV Connectivity to Workflow-Driven Capability Orchestration",
+      "published": "2026-10-13T03:14:04Z",
+      "abstract_sha256": "86ee5475eb41854d03d46f2c5e78be49ab7996767cf51db228b7c8da56ef7005"
+    },
+    {
+      "id": "2610.18381",
+      "source_id": "2610.18381v1",
+      "source_url": "http://arxiv.org/abs/2610.18381v1",
+      "title": "Benchmarking Interaction-Oriented Aerial Mobility across Heterogeneous Environments",
+      "published": "2026-10-13T13:33:38Z",
+      "abstract_sha256": "e1148909d23022d43a58df1a81b17ab7591d4b38c9d4bf850363c7f23ac958c1"
+    },
+    {
+      "id": "2610.18425",
+      "source_id": "2610.18425v2",
+      "source_url": "http://arxiv.org/abs/2610.18425v2",
+      "title": "CALM: Decentralized Control of Cooperative Aerial Manipulation with Multi-Agent Reinforcement Learning",
+      "published": "2026-10-13T14:03:36Z",
+      "abstract_sha256": "09be1f7fb001b84202645495eb3ff2064aa437ecaa34c7dd72487ee72e61b618"
+    },
+    {
+      "id": "2610.18850",
+      "source_id": "2610.18850v1",
+      "source_url": "http://arxiv.org/abs/2610.18850v1",
+      "title": "Collaborative Planning for UAV-UGV Teams under Operational Constraints via Masked Error-bounded Neuro-Symbolic Diffusion",
+      "published": "2026-10-13T17:58:37Z",
+      "abstract_sha256": "04a6e5a3c579013295702323e7623d3330816e6854177943bd0b48b185ab3a94"
+    },
+    {
+      "id": "2610.19154",
+      "source_id": "2610.19154v1",
+      "source_url": "http://arxiv.org/abs/2610.19154v1",
+      "title": "Agronomic Characterization and Time-Series UAV Phenotyping to Support Field Pea Breeding in Iowa",
+      "published": "2026-10-13T20:21:52Z",
+      "abstract_sha256": "4f201d50d7242f850aec43671a425262a6108bfed58523b6bb06e561980b92de"
+    },
+    {
+      "id": "2610.20924",
+      "source_id": "2610.20924v1",
+      "source_url": "http://arxiv.org/abs/2610.20924v1",
+      "title": "Resilient and Efficient Aerial Wireless Sensor Networks Using Pinching-Antenna Systems",
+      "published": "2026-10-14T20:55:08Z",
+      "abstract_sha256": "e0f53a0886d745529d4e8634bcc692349d3517f0ef732e7465bf28af6d3a41b7"
+    },
+    {
+      "id": "2610.21225",
+      "source_id": "2610.21225v1",
+      "source_url": "http://arxiv.org/abs/2610.21225v1",
+      "title": "Micro-Doppler Sensing for UAV Flight-State Estimation in ISAC Networks",
+      "published": "2026-10-15T04:15:19Z",
+      "abstract_sha256": "212198edbe006b75be0ee855e7766a6ab8063e0bf75a1a3ced3ce28d945a10b3"
+    },
+    {
+      "id": "2610.22085",
+      "source_id": "2610.22085v1",
+      "source_url": "http://arxiv.org/abs/2610.22085v1",
+      "title": "Coverage-Preserving Self-Healing in Partially Observable 3D UAV Swarm Networks via an Advection-Diffusion Graph Transformer",
+      "published": "2026-10-15T15:39:34Z",
+      "abstract_sha256": "bac5b58bdd00b6434168786f83768316fbd24385a835f43597d3a624ba97b304"
+    },
+    {
+      "id": "2610.22092",
+      "source_id": "2610.22092v1",
+      "source_url": "http://arxiv.org/abs/2610.22092v1",
+      "title": "Onboard Lightweight LLM Reasoning for Human-Aware Safe UAV Navigation",
+      "published": "2026-10-15T15:43:49Z",
+      "abstract_sha256": "c5f0d11dae97767f80f1863a501bd8f65b1694494b5ffe5a43d8f548248def6f"
+    },
+    {
+      "id": "2610.22995",
+      "source_id": "2610.22995v1",
+      "source_url": "http://arxiv.org/abs/2610.22995v1",
+      "title": "Integrated Sensing and Communication in 3GPP: Standardization, Performance Evaluation, and Experimental Validation Toward 6G",
+      "published": "2026-10-16T06:20:22Z",
+      "abstract_sha256": "a972dea377d853c7e1ee715b158202e8e3ba5615378c504fc1377824a92e9c46"
+    },
+    {
+      "id": "2610.23277",
+      "source_id": "2610.23277v1",
+      "source_url": "http://arxiv.org/abs/2610.23277v1",
+      "title": "Fluid-Spatiotemporal Stochastic Geometry for Information Flow in Non-Stationary Fields: Kinematics and Field Reconstruction",
+      "published": "2026-10-16T10:48:31Z",
+      "abstract_sha256": "ff520920336655fe7aa34e2e52bc0278f4000f2b75a061aa3e8244293451a2ab"
+    },
+    {
+      "id": "2610.24182",
+      "source_id": "2610.24182v1",
+      "source_url": "http://arxiv.org/abs/2610.24182v1",
+      "title": "Precision Cotton Disease Management: Leveraging UAV Imagery and Custom YOLO Deep Learning Framework for Enhanced Detection",
+      "published": "2026-10-16T19:58:11Z",
+      "abstract_sha256": "ef9670a5cb883781d8fc3a8f341317b7ea3ae83345655e861f0e0cf6696ede8c"
+    },
+    {
+      "id": "2610.24992",
+      "source_id": "2610.24992v1",
+      "source_url": "http://arxiv.org/abs/2610.24992v1",
+      "title": "MultiAltitudeSR: Multi-Altitude Agricultural UAV Image Super-Resolution via Physical Ground Sampling Distance Conditioning",
+      "published": "2026-10-18T03:51:58Z",
+      "abstract_sha256": "7542189ab6b6917054d9ceb8e88e42bf3ea407dcf061771b0411a0facc9d0236"
+    },
+    {
+      "id": "2610.25407",
+      "source_id": "2610.25407v1",
+      "source_url": "http://arxiv.org/abs/2610.25407v1",
+      "title": "AeroDASH: Asynchronous Vision-Language-Action Control for Continuous UAV Flight",
+      "published": "2026-10-18T17:05:56Z",
+      "abstract_sha256": "b5f8422ae6638643cab5a9821f675353a803dca9b587f96aeeb027c364aa22e0"
+    },
+    {
+      "id": "2610.27110",
+      "source_id": "2610.27110v1",
+      "source_url": "http://arxiv.org/abs/2610.27110v1",
+      "title": "MatchCityLoc: Aerial Localization in LoD City Models via Surface Normal Matching",
+      "published": "2026-10-19T18:10:59Z",
+      "abstract_sha256": "5aebf696102955ea687a5b4968d74a1f15a8f400e740734003dc0e37dcd64777"
+    },
+    {
+      "id": "2610.28309",
+      "source_id": "2610.28309v1",
+      "source_url": "http://arxiv.org/abs/2610.28309v1",
+      "title": "Generative Diffusion Models for Secure UAV-ISAC with Real-Time Target Tracking",
+      "published": "2026-10-20T14:50:58Z",
+      "abstract_sha256": "f6bcc29abd53bddd8b1995f2bb7f73195bf1cf80998574a7d9c90223d38c6474"
+    },
+    {
+      "id": "2610.30053",
+      "source_id": "2610.30053v1",
+      "source_url": "http://arxiv.org/abs/2610.30053v1",
+      "title": "NLOS-Aware TDOA-Based UAV Localization: Cramér-Rao Bounds, Measurement Modeling, and Experimental Validation",
+      "published": "2026-10-21T17:13:15Z",
+      "abstract_sha256": "eb5b9ae7b950003c6970d32e5c47a52c2b6d39fc9be71f2a6448a5a9dff43701"
+    },
+    {
+      "id": "2610.30566",
+      "source_id": "2610.30566v2",
+      "source_url": "http://arxiv.org/abs/2610.30566v2",
+      "title": "Learning-Oriented Fault-Tolerant Control for UAVs with Time-Varying Fault Estimation",
+      "published": "2026-10-22T00:48:44Z",
+      "abstract_sha256": "4073825a1b362cea096393789d034afe09945da5503ebeaea1ee37df0e7e26a6"
+    },
+    {
+      "id": "2610.30609",
+      "source_id": "2610.30609v1",
+      "source_url": "http://arxiv.org/abs/2610.30609v1",
+      "title": "KinoUAV: A Benchmark for Safe and Stable UAV Vision-Language Navigation with Kinodynamic Modeling",
+      "published": "2026-10-22T02:16:48Z",
+      "abstract_sha256": "e3357f36bbeaa3b41a96a17497582b5306f5fcd0c8add6c3ee92c7e7c9020c77"
+    },
+    {
+      "id": "2610.30768",
+      "source_id": "2610.30768v1",
+      "source_url": "http://arxiv.org/abs/2610.30768v1",
+      "title": "Adaptive Deadline- and Energy-Aware Caching Algorithms in Dynamic Multi-UAV Edge Networks",
+      "published": "2026-10-22T05:42:44Z",
+      "abstract_sha256": "2435ee5f65c2c2a56f953be8182b04b1f950a8e1deff7d2e5b53c93eb80cbebe"
+    },
+    {
+      "id": "2610.31029",
+      "source_id": "2610.31029v1",
+      "source_url": "http://arxiv.org/abs/2610.31029v1",
+      "title": "AERIAL: Mission-Aware LLM Selection for Language-Driven UAV Control in Flying Networks",
+      "published": "2026-10-22T10:05:43Z",
+      "abstract_sha256": "e26928ee0b94089fa740c97192a65b6bde73c6e9b4ca06f604c66903af1a5089"
+    },
+    {
+      "id": "2610.31962",
+      "source_id": "2610.31962v1",
+      "source_url": "http://arxiv.org/abs/2610.31962v1",
+      "title": "Practical Complete Tracking Through Gimbaled Unidirectional Actuation with Application to Multirotor UAVs",
+      "published": "2026-10-22T22:11:44Z",
+      "abstract_sha256": "ef6c1aa5240bf152dce9f3609e9c21009ec152b29e01d5c7e7cc855f39509170"
+    },
+    {
+      "id": "2610.33295",
+      "source_id": "2610.33295v1",
+      "source_url": "http://arxiv.org/abs/2610.33295v1",
+      "title": "Concurrent Task Orchestration: Hierarchical Trusted Collaborator Group Formation for Constrained Resource Allocation",
+      "published": "2026-10-23T21:06:36Z",
+      "abstract_sha256": "c3c5f1b7acd3d4198d2b3d7abc6b8e8c20506328dbb3b386046640b5963d7dc4"
+    },
+    {
+      "id": "2610.35342",
+      "source_id": "2610.35342v1",
+      "source_url": "http://arxiv.org/abs/2610.35342v1",
+      "title": "VisGeo-PipeTrack: A Visual Geometric Servo Control Framework with MPC-RCAPID Control for UAV-Based Dynamic Pipes Tracking",
+      "published": "2026-10-26T12:34:40Z",
+      "abstract_sha256": "53ccc4ae4f56fff8b4b92507692ec56c5611795b22fe8fa34f13d99d0b12a895"
+    },
+    {
+      "id": "2610.35729",
+      "source_id": "2610.35729v1",
+      "source_url": "http://arxiv.org/abs/2610.35729v1",
+      "title": "A Category-Selective Encryption Framework for Privacy Protection of UAV Images",
+      "published": "2026-10-26T16:46:17Z",
+      "abstract_sha256": "50705dd98b5309bc603146fb5a0173dd90f3b3bc939972eb2c8a9d90c0127626"
+    },
+    {
+      "id": "2610.37897",
+      "source_id": "2610.37897v1",
+      "source_url": "http://arxiv.org/abs/2610.37897v1",
+      "title": "Efficient Joint Trajectory Optimization and Resource Allocation for Secure UAV Networks: A Deep Reinforcement Learning Approach",
+      "published": "2026-10-27T19:36:27Z",
+      "abstract_sha256": "65276fc9458c19aa12b513644471773976269cf22b10ed651abb80edb5a7232d"
+    },
+    {
+      "id": "2610.38106",
+      "source_id": "2610.38106v2",
+      "source_url": "http://arxiv.org/abs/2610.38106v2",
+      "title": "TGTV: Interpretable Multivariate Time-Series Anomaly Detection in UAV Telemetry",
+      "published": "2026-10-28T00:44:22Z",
+      "abstract_sha256": "58a80ed6389dcc77fd054a8cf95deec7ce5201943367acc4b5e20331ae818106"
+    },
+    {
+      "id": "2610.38638",
+      "source_id": "2610.38638v1",
+      "source_url": "http://arxiv.org/abs/2610.38638v1",
+      "title": "Finite-State Uncertainty-Aware Widely-Linear Equalization for Aeronautical GMSK Links",
+      "published": "2026-10-28T10:52:08Z",
+      "abstract_sha256": "6e6c1536d3a6df417fcc08906c4c342f8b40ef027cba649d5ab62261433f3c78"
+    },
+    {
+      "id": "2610.39082",
+      "source_id": "2610.39082v1",
+      "source_url": "http://arxiv.org/abs/2610.39082v1",
+      "title": "Stability-Performance Trade-off in Maritime Integrated Sensing, Communication, and Computation: A Lyapunov-Guided Dual-Timescale Hierarchical RL Approach",
+      "published": "2026-10-29T00:23:17Z",
+      "abstract_sha256": "935849eb08eadc6c20daa127626848a5d3518130a35b142a6228ddbd36f7a1fa"
+    },
+    {
+      "id": "2611.00090",
+      "source_id": "2611.00090v1",
+      "source_url": "http://arxiv.org/abs/2611.00090v1",
+      "title": "Energy-Efficient UAV Covert Communications via Metaheuristic Optimization",
+      "published": "2026-10-22T09:24:38Z",
+      "abstract_sha256": "b6f4cbe5c5d23ebec08888088a676fe52030da139669ab1fe5971f3724a2d97c"
+    },
+    {
+      "id": "2611.00105",
+      "source_id": "2611.00105v1",
+      "source_url": "http://arxiv.org/abs/2611.00105v1",
+      "title": "Detector-Integrated Multi-Cue Association for Occlusion-Aware UAV Multi-Object Tracking",
+      "published": "2026-10-27T05:19:10Z",
+      "abstract_sha256": "71d5a2bcc9e1e6860dd21d6cd084f0fa4217617303733d5656b571b6fcdb9e15"
+    },
+    {
+      "id": "2611.10566",
+      "source_id": "2611.10566v2",
+      "source_url": "http://arxiv.org/abs/2611.10566v2",
+      "title": "Recursive Bayesian Monitoring of SLAM Failures for LiDAR-Based UAV Navigation",
+      "published": "2026-11-07T08:14:21Z",
+      "abstract_sha256": "3ed6d2f83278ef2fd1c99fa803a95c896b3aee8c2bbfe0f964d5e6647e45a001"
+    }
+  ],
+  "corpus_fingerprint_sha256": "285abf7b10e7f5175b57e54a3856813f084cd87b2245fd42ffd42e12d6a4a41c",
+  "note": "Document separation is checked by version-independent arXiv ID and exact normalized abstract hash within the holdout. This does not imply semantic independence or independent expert annotation."
+}
