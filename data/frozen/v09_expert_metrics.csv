@@ -1,0 +1,16 @@
+﻿method;k;term_hits;precision_at_k;new_card_hits;useful_at_k;borderline_count
+baseline;10;4;0.4;1;0.1;
+baseline;20;8;0.4;3;0.15;
+baseline;30;11;0.366667;4;0.133333;
+balanced;10;8;0.8;4;0.4;
+balanced;20;11;0.55;7;0.35;
+balanced;30;18;0.6;12;0.4;
+matcher;10;9;0.9;8;0.8;
+matcher;20;19;0.95;16;0.8;
+matcher;30;27;0.9;22;0.733333;
+hybrid;10;10;1.0;9;0.9;
+hybrid;20;19;0.95;17;0.85;
+hybrid;30;28;0.933333;25;0.833333;
+hybrid_v09;10;10;1.0;8;0.8;
+hybrid_v09;20;20;1.0;17;0.85;
+hybrid_v09;30;29;0.966667;26;0.866667;

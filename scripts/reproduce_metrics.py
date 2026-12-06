@@ -84,15 +84,19 @@ def check_reported(actual,reported_path):
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--rankings',type=Path,default=ROOT/'data/frozen/v09_rankings.csv')
-    p.add_argument('--labels',type=Path,default=ROOT/'data/annotations/v09_preliminary_labels_99.csv')
+    preliminary_labels = ROOT / 'data/annotations/v09_preliminary_labels_99.csv'
+    p.add_argument('--labels',type=Path,default=preliminary_labels)
     p.add_argument('--output',type=Path,default=ROOT/'results/v09_metrics_recomputed.csv')
     p.add_argument('--check-reported',action='store_true',help='Assert equality to original preliminary results')
     a=p.parse_args(argv)
     scores=compute(rows(a.rankings),rows(a.labels))
     if a.check_reported:check_reported(scores,ROOT/'data/frozen/v09_metrics_reported.csv')
     write_csv(a.output,scores)
+    warning = 'Recall is not estimated.'
+    if a.labels.resolve() == preliminary_labels.resolve():
+        warning = 'Preliminary labels are not independently validated. ' + warning
     a.output.with_suffix('.json').write_text(json.dumps({'label_file':str(a.labels),'metrics':scores,
-      'warning':'Preliminary labels are not independently validated; recall is not estimated.'},ensure_ascii=False,indent=2),encoding='utf8')
+      'warning':warning},ensure_ascii=False,indent=2),encoding='utf8')
     print('method           Top  Technical   P@k       New cards   Useful@k')
     for r in scores:
         print(f'{r["method"]:<16} {r["k"]:>3}  {str(r["term_hits"]):>9}   {str(r["precision_at_k"]):>7}   {str(r["new_card_hits"]):>9}   {str(r["useful_at_k"]):>7}')
